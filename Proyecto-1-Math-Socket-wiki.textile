@@ -3,6 +3,7 @@ a. Breve descripción del problema.
 Math socket es un juego de mesa para dos jugadores simultáneos. El juego consiste en un tablero de nxn, donde el tamaño n es definido por los estudiantes, pero debe ser mínimo de 4x4 y máximo de 6x6. Dentro de dicho tablero existirán tres tipos diferentes de casillas: Reto, Túnel o Trampa. Cada casilla tendrá una función particular. Además, el tablero es representado como una lista doblemente enlazada. 
 
 b. Diagrama de clases.
+![MathSocket_Diagram Class](https://user-images.githubusercontent.com/78519196/134248474-8a2ca8cf-e2ce-4e80-ae12-3ec789d35c39.png)
 
 c. Descripción de las estructuras de datos desarrolladas.
 
