@@ -6,7 +6,11 @@ b. Diagrama de clases.
 !![MathSocket_Diagram Class](https://user-images.githubusercontent.com/78519196/134248474-8a2ca8cf-e2ce-4e80-ae12-3ec789d35c39.png)!
 
 c. Descripción de las estructuras de datos desarrolladas.
+Se utilizó una única estructura de dato, se utilizó un Singleton en la clase "AccederLista", para poder acceder a la lista en cualquier parte del programa
+sin cambiar su valor. Esto es necesario ya que el tablero es constante a medida que se desarrolla el juego, si este cambia, se tendría que empezar
+desde cero el juego
 
 d. Descripción detallada de los algoritmos desarrollados.
+
 
 e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
