@@ -15,7 +15,7 @@ Se utilizó una única estructura de dato, se utilizó un Singleton en la clase 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 d. Descripción detallada de los algoritmos desarrollados.
-De la clase "Tablero_Controller" están presentes:
+# De la clase "Tablero_Controller" están presentes:
 * Método "Tirar_dado": este método se encarga del movimiento principal para ambas fichas, las fichas pueden avanzar entre 1 y 4 casillas, dependiendo del valor aleatorio del dado que tiren. 
 Para saber de quién es el turno, se utiliza un booleano "Turno". Si el booleano es True: es turno del Server. Si el booleano es False: es turno del Cliente.
 Para moverse, primero se obtiene el valor aleatorio del dado, seguidamente se obtiene el valor de la casilla en la que está, seguidamente se suman ambos valores, y el total se compara con el número de cada casilla, si coinciden, se mueve la ficha a esa casilla. Además, al caer en la casilla, detecta su tipo leyendo el Texto que tiene, si coincide ya sea con "R" se activa el botón para Reto / con "T" se activa el botón para trampa / con "U" se activa el botón para túnel.
