@@ -14,3 +14,5 @@ d. Descripción detallada de los algoritmos desarrollados.
 
 
 e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
+Generalmente se presenta solamente un problema cuando el jugador presiona los botónes rápidamente, hacer esto puede llevar a que los datos no
+se obtengan correctamente, evitando su correcto funcionamiento.
