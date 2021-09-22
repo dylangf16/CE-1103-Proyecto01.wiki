@@ -2,16 +2,26 @@ Bienvenido a Proyecto-1-Math-Socket wiki!
 a. Breve descripción del problema.
 Math socket es un juego de mesa para dos jugadores simultáneos. El juego consiste en un tablero de nxn, donde el tamaño n es definido por los estudiantes, pero debe ser mínimo de 4x4 y máximo de 6x6. Dentro de dicho tablero existirán tres tipos diferentes de casillas: Reto, Túnel o Trampa. Cada casilla tendrá una función particular. Además, el tablero es representado como una lista doblemente enlazada. 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 b. Diagrama de clases.
 !![MathSocket_Diagram Class](https://user-images.githubusercontent.com/78519196/134248474-8a2ca8cf-e2ce-4e80-ae12-3ec789d35c39.png)!
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 c. Descripción de las estructuras de datos desarrolladas.
-Se utilizó una única estructura de dato, se utilizó un Singleton en la clase "AccederLista", para poder acceder a la lista en cualquier parte del programa
-sin cambiar su valor. Esto es necesario ya que el tablero es constante a medida que se desarrolla el juego, si este cambia, se tendría que empezar
-desde cero el juego
+Se utilizó una única estructura de dato, se utilizó un Singleton en la clase "AccederLista", para poder acceder a la lista en cualquier parte del programa sin cambiar su valor. Esto es necesario ya que el tablero es constante a medida que se desarrolla el juego, si este cambia, se tendría que empezar desde cero el juego.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 d. Descripción detallada de los algoritmos desarrollados.
+De la clase "Tablero_Controller" están presentes:
+* Método "Tirar_dado": este método se encarga del movimiento principal para ambas fichas, las fichas pueden avanzar entre 1 y 4 casillas, dependiendo del valor aleatorio del dado que tiren. 
+Para saber de quién es el turno, se utiliza un booleano "Turno". Si el booleano es True: es turno del Server. Si el booleano es False: es turno del Cliente.
+Para moverse, primero se obtiene el valor aleatorio del dado, seguidamente se obtiene el valor de la casilla en la que está, seguidamente se suman ambos valores, y el total se compara con el número de cada casilla, si coinciden, se mueve la ficha a esa casilla. Además, al caer en la casilla, detecta su tipo leyendo el Texto que tiene, si coincide ya sea con "R" se activa el botón para Reto / con "T" se activa el botón para trampa / con "U" se activa el botón para túnel.
+* Método "Iniciar": se encarga de cargar la lista Doblemente enlazada y darle un valor de esa lista a cada texto de la casilla, además, hace visible el botón "Tirar" para que se pueda ejecutar el método "Tirar_dado". Finalmente, le da una ID a cada casilla para tener un orden y facilitar el movimiento en el tablero en el método "Tirar_dado".
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
 Generalmente se presenta solamente un problema cuando el jugador presiona los botónes rápidamente, hacer esto puede llevar a que los datos no
