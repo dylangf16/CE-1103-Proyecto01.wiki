@@ -24,13 +24,31 @@ Para moverse, primero se obtiene el valor aleatorio del dado, seguidamente se ob
 * Método "Tirar2": se encarga de la mecánica de "Túnel", la cuál consiste en permitir avanzar al jugar entre 1 y 3 casillas, dependiendo del valor que obtenga aleatoriamente, este método aparece cuando el jugador cae en una casilla con el texto "U". Su cambio de casilla es similar a la forma en como el jugador cambia de casilla en el método "Tirar_Dado". Una vez que el jugador se mueve, cambia el turno, y desaparece este botón y aparece el botón para ejecutar el método "Tirara_Dado".
 * Método "Tira3": se encarga de la mecánica de "Trampa", la cuál consiste en retroceder al jugador entre 1 y 3 casillas, dependiendo del valor que obtenga aleatoriamente, este método aparece cuando el jugador cae en una casilla con el texto "T". Su cambio de casilla es similar a la forma en como el jugador cambia de casilla en el método "Tirar_Dado". Una vez que el jugador se mueve, cambia el turno, y desaparece este botón y aparece el botón para ejecutar el método "Tirara_Dado".
 
+-De la clase "Inicio_Controller" en el paquete "com.example.proyecto1mathsocket" están presentes:
+* Método "Conectar_Cliente": Botón estético, hace visible el botón que ejecuta el método "Iniciar_Server"
+* Método "Iniciar_server": Botón estético, hace visible el botón que ejecuta el método "Empezar_Juego"
+* Método "Empezar_Juego": se encarga de iniciar el tablero
+
+-De la clase "Responder_Controller" en el paquete "com.example.proyecto1mathsocket" están presentes:
+* Método "Correcto": se encarga de ejecutar el cliente, y además devolver la respuesta "Correcto" al servidor.
+* Método "Incorrecto": se encarga de ejecutar el cliente, y además devolver la respuesta "Incorrecto" al servidor.
+
 -De la clase "DoubleList" en el paquete "DoublyLinkedList" están presentes:
 * Método "addCharAtEnd": se encarga de ir agregando al final de la lista doblemente enlazada, valores aleatorios dados por el método "creación".
 * Método "ToString": se encarga de convertir la lista doblemente enlazada a un String, para facilitar su manipulación en el tablero.
 Método "creación": se encarga en llevar el control del porcentaje de veces que se agrega cada posible tipo de casilla a la lista doblemente enlazada, agregando un 50% casillas tipo Reto, un 25% casillas tipo Tunel y un 25% casillas tipo Trampa.
 
 -De la clase "AccederLista" en el paquete "DoublyLinkedList" están presentes:
-* Método "addCharAtEnd":
+* Método "getInstance": este se encarga de establecer la lista doblemente enlazada como privada, así nunca cambia a lo largo del juego, además, permite obtener la lista completa en caso de ser necesaria.
+
+-De la clase "Client" en el paquete "Server_Client" están presentes:
+* Método "main": se encarga de ejecutar el cliente y estar constantemente esperando una respuesta del servidor, al recibir una respuesta, devuelve un mensaje, ya sea "Correcto" o "Incorrecto", dependiendo de lo enviado por la clase "Responder_Controller", en el paquete "com.example.proyecto1mathsocket".
+
+-De la clase "Server" en el paquete "Server_Client" están presentes:
+* Método "main": se encarga de ejecutar el servidor, envía un mensaje al cliente para informarle que necesita un mensaje, ya sea "Correcto" o "Incorrecto" para así devolver este mensaje a la clase "Tablero_Controller" en el paquete "com.example.proyecto1mathsocket".
+
+El resto de clases como "Inicio_Application", "Responder_Application", "Tablero_application" en el paquete "com.example.proyecto1mathsocket", son clases meramente para lograr ejecutar sus respectivos controladores, esto así ya que esta es la forma en como JavaFX trabaja sus programas. Estas clases ejecutan los archivos FXML "Inicio-view", "Responder-view", "Tablero-view", las cuales están ubicadas en el paquete "resources/com.example.proyecto1mathsocket". En estos archivos es en dónde se encuentra el código visual de cada interfaz gráfica utilizada.
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 e. Problemas encontrados en forma de bugs de github: En esta sección se detalla cualquier problema que no se ha podido solucionar en el trabajo.
