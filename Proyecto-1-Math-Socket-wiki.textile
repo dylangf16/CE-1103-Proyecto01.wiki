@@ -5,7 +5,7 @@ Math socket es un juego de mesa para dos jugadores simultáneos. El juego consis
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 b. Diagrama de clases.
-!![MathSocket_Diagram Class](https://user-images.githubusercontent.com/78519196/134248474-8a2ca8cf-e2ce-4e80-ae12-3ec789d35c39.png)!
+"Diagrama de Clases":https://github.com/dylangf16/Proyecto-1-Math-Socket/blob/main/MathSocket_Diagram%20Class.png
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
